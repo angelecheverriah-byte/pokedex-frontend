@@ -7,7 +7,6 @@ interface Props {
 }
 
 const StatBar: React.FC<Props> = ({ label, value, color }) => {
-  // La PokeAPI suele tener stats de 0 a 255. Calculamos el porcentaje.
   const percentage = Math.min((value / 150) * 100, 100);
 
   return (

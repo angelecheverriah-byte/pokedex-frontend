@@ -16,10 +16,10 @@ const Layout = () => {
       <nav className="bg-white w-full md:w-64 md:min-h-screen shadow-2xl z-10 p-6 flex flex-col">
         <div className="mb-10">
           <h2 className="text-2xl font-black text-blue-600 tracking-tighter">
-            POKÉ-TALANA
+            POKEMON
           </h2>
           <p className="text-[10px] text-gray-400 font-bold uppercase tracking-widest">
-            Master Challenge
+            Pokemon Master
           </p>
         </div>
 
@@ -50,7 +50,7 @@ const Layout = () => {
         </div>
 
         <div className="mt-auto pt-6 text-[10px] text-gray-300 font-medium text-center">
-          Hecho con ❤️ para la prueba técnica
+          Hecho con ❤️ para seguir aprendiendo
         </div>
       </nav>
 
